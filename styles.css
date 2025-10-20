@@ -1,13 +1,41 @@
 body {
-    background-color: rgb(40, 40, 40);
+    background-color: rgb(70, 69, 66);
 }
 
 h1 {
     text-align: center;
-    color: white;
+    color: rgb(255, 255, 255);
     font-size: 60px;
 }
 /* Start here by styling the main div section */
 .main {
-    
+    background-color:rgb(255, 231, 199);
+    padding: 100px;
+    border: 15%;
+    border-radius: 5px;
+    height: 650px;
+    width: 750px;
+    margin-left: 100px;
+}
+
+.square {
+    font-size: 70px;
+    margin: 80px;
+    text-align-center:
+}
+
+.square:hover {
+    background-color: orange;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.square:active::after {
+    content: "☠️";
+}
+
+.square:before {
+   content: "??";
+   font-size: 15px;
+   margin-left: 20%;
 }
